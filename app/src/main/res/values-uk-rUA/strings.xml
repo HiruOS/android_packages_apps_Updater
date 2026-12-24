@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">Оновлювач</string>
+    <string name="app_name">HiruOS</string>
     <!-- This is matched with system_update_settings_list_item_title
          from the Settings app. -->
     <string name="display_name">Системні оновлення</string>
@@ -117,8 +117,8 @@
     <string name="found_bug">Знайшли помилку? Повідомте про неї згідно з нашою інструкцією:</string>
     <string name="updates_zero_state_title">Немає доступних оновлень</string>
     <string name="updates_zero_state_description">Нові збірки для цього пристрою з’являться тут, щойно стануть доступними.</string>
-    <string name="list_build_version">Evolution X <xliff:g id="version" example="14.1">%1$s</xliff:g></string>
-    <string name="list_build_version_date">Evolution X <xliff:g id="version" example="14.1">%1$s</xliff:g> – <xliff:g id="date" example="July 11, 2017">%2$s</xliff:g></string>
+    <string name="list_build_version">HiruOS <xliff:g id="version" example="14.1">%1$s</xliff:g></string>
+    <string name="list_build_version_date">HiruOS <xliff:g id="version" example="14.1">%1$s</xliff:g> – <xliff:g id="date" example="July 11, 2017">%2$s</xliff:g></string>
     <string name="list_update_size">Розмір оновлення: <xliff:g id="size" example="1.34 GB">%1$s</xliff:g></string>
     <string name="list_security_update">Оновлення безпеки: <xliff:g id="date" example="Jan 2026">%1$s</xliff:g></string>
     <string name="list_major_android_upgrade">Велике оновлення версії Android</string>

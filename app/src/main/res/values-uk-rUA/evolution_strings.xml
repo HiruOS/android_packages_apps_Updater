@@ -10,7 +10,7 @@
     <string name="support_donate">Підтримати проект</string>
     <string name="pref_category_appearance">Вигляд</string>
     <string name="menu_show_logo">Показати логотип</string>
-    <string name="menu_show_logo_summary">Показувати логотип Evolution X на головному екрані</string>
+    <string name="menu_show_logo_summary">Показувати логотип HiruOS на головному екрані</string>
     <string name="menu_show_updater_icon">Показувати значок оновлення</string>
-    <string name="menu_show_updater_icon_summary">Відображати значок оновлювача у верхній панелі. Якщо цю опцію вимкнено, там натомість відображається логотип Evolution X.</string>
+    <string name="menu_show_updater_icon_summary">Відображати значок оновлювача у верхній панелі. Якщо цю опцію вимкнено, там натомість відображається логотип HiruOS.</string>
 </resources>

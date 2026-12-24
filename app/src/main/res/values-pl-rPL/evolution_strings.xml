@@ -11,7 +11,7 @@
     <string name="support_donate">Wesprzyj</string>
     <string name="pref_category_appearance">Wygląd</string>
     <string name="menu_show_logo">Pokaż logo</string>
-    <string name="menu_show_logo_summary">Pokaż logo Evolution X na ekranie głównym</string>
+    <string name="menu_show_logo_summary">Pokaż logo HiruOS na ekranie głównym</string>
     <string name="menu_show_updater_icon">Pokaż ikonę aktualizatora</string>
-    <string name="menu_show_updater_icon_summary">Pokaż ikonę aktualizatora na górnym pasku.\nPo wyłączeniu wyświetla się tam logo Evolution X</string>
+    <string name="menu_show_updater_icon_summary">Pokaż ikonę aktualizatora na górnym pasku.\nPo wyłączeniu wyświetla się tam logo HiruOS</string>
 </resources>

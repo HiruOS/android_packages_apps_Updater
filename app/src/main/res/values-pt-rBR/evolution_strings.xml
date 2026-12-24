@@ -10,7 +10,7 @@
     <string name="support_donate">Doar</string>
     <string name="pref_category_appearance">Aparência</string>
     <string name="menu_show_logo">Mostrar logotipo</string>
-    <string name="menu_show_logo_summary">Mostrar o logotipo do Evolution X na tela principal</string>
+    <string name="menu_show_logo_summary">Mostrar o logotipo do HiruOS na tela principal</string>
     <string name="menu_show_updater_icon">Mostrar ícone do atualizador</string>
-    <string name="menu_show_updater_icon_summary">Mostrar o ícone do atualizador na barra superior. Quando desativado, o logotipo do Evolution X é mostrado no lugar</string>
+    <string name="menu_show_updater_icon_summary">Mostrar o ícone do atualizador na barra superior. Quando desativado, o logotipo do HiruOS é mostrado no lugar</string>
 </resources>

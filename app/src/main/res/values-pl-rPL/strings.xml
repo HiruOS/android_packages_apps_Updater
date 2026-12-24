@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <resources xmlns:xliff="urn:oasis:names:tc:xliff:document:1.2">
-    <string name="app_name">Aktualizator</string>
+    <string name="app_name">HiruOS</string>
     <!-- This is matched with system_update_settings_list_item_title
          from the Settings app. -->
     <string name="display_name">Aktualizacje systemu</string>
