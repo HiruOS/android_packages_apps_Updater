@@ -3,7 +3,7 @@
      SPDX-FileCopyrightText: The LineageOS Project
      SPDX-License-Identifier: Apache-2.0
 -->
-<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+<manifest xmlns:tools="http://schemas.android.com/tools" xmlns:android="http://schemas.android.com/apk/res/android"
     package="org.evolution.updater"
     android:versionCode="1">
 
@@ -23,12 +23,12 @@
     <application
         android:name=".UpdaterApplication"
         android:allowBackup="false"
-        android:icon="@mipmap/ic_launcher"
+        android:icon="@mipmap/hiru_ic_launcher"
         android:label="@string/display_name"
         android:requestLegacyExternalStorage="true"
         android:supportsRtl="true"
         android:theme="@style/Theme.SpaLib"
-        android:usesCleartextTraffic="false">
+        android:usesCleartextTraffic="false" tools:replace="android:icon">
 
         <activity
             android:name=".preferences.PreferencesActivity"
